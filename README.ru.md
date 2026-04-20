@@ -1,6 +1,6 @@
 # 💰 Finance Tracker API
 
-- 🇷🇺 Русский | 🇬🇧 [English](README.en.md)
+- 🇷🇺 Русский | 🇬🇧 [English](README.md)
 
 REST API для личного учёта финансов на базе Django + Django REST Framework + PostgreSQL.
 

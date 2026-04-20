@@ -1,6 +1,6 @@
 # 💰 Finance Tracker API
 
-- 🇬🇧 English | 🇷🇺 [Русский](README.md)
+- 🇬🇧 English | 🇷🇺 [Русский](README.ru.md)
 
 REST API for personal finance tracking built with Django + Django REST Framework + PostgreSQL.
 
