@@ -1,0 +1,40 @@
+# Python
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Django / static
+staticfiles/
+
+# Env
+.env
+
+# Logs
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing / cache
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Node (если вдруг будет фронт)
+node_modules/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
