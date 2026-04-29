@@ -247,7 +247,7 @@ python manage.py runserver
 
 ---
 
-## 👤 Author
+## 🎯 Project Purpose
 
 Built as a backend portfolio project to demonstrate:
 
@@ -261,14 +261,14 @@ Built as a backend portfolio project to demonstrate:
 
 ## 📄 env.example
 ```
-# Database
+# Django
 DB_NAME=finance_tracker
 DB_USER=task_user
 DB_PASSWORD=password
 DB_HOST=db
 DB_PORT=5432
 
-# Django
 SECRET_KEY=your-secret-key
 DEBUG=True
 ```
+

@@ -247,7 +247,7 @@ python manage.py runserver
 
 ---
 
-## 👤 Автор
+## 🎯 Цель проекта
 
 Проект создан как портфельная backend-работа. Демонстрирует:
 
@@ -261,14 +261,19 @@ python manage.py runserver
 
 ## 📄 env.example
 ```
-# База данных
+# Postgres
+POSTGRES_DB=finance_tracker
+POSTGRES_USER=task_user
+POSTGRES_PASSWORD=password
+
+# Django(База данных)
 DB_NAME=finance_tracker
 DB_USER=task_user
 DB_PASSWORD=password
-DB_HOST=localhost
+DB_HOST=db
 DB_PORT=5432
 
-# Django
 SECRET_KEY=your-secret-key
 DEBUG=True
 ```
+
